@@ -27,16 +27,16 @@ export default function Contact() {
   };
 
   return (
-    <div className="bg-[#0a0a0a] min-h-screen pt-32 md:pt-40 pb-24 relative overflow-hidden">
+    <div className="bg-[#061a3c] min-h-screen pt-32 md:pt-40 pb-24 relative overflow-hidden">
       {/* Subtle background watermark */}
-      <div className="pointer-events-none select-none absolute top-28 right-6 lg:right-16 font-serif text-[120px] md:text-[220px] font-bold text-white/[0.025] leading-none">
+      <div className="pointer-events-none select-none absolute top-28 right-6 lg:right-16 font-serif text-[120px] md:text-[220px] font-bold text-white/[0.03] leading-none">
         TALK
       </div>
 
       <div className="max-w-7xl mx-auto px-6 lg:px-10 relative z-10">
         <Link
           to="/"
-          className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.25em] uppercase text-slate-400 hover:text-[#c1a96c] transition-colors mb-10"
+          className="inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.25em] uppercase text-blue-200/80 hover:text-[#d4af37] transition-colors mb-10"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>BACK TO HOME</span>
@@ -45,8 +45,8 @@ export default function Contact() {
         {/* Header */}
         <div className="max-w-3xl space-y-5 mb-16">
           <div className="flex items-center gap-3">
-            <span className="h-[1px] w-8 bg-[#c1a96c]" />
-            <p className="text-[11px] font-medium tracking-[0.3em] uppercase text-[#c1a96c]">
+            <span className="h-[1px] w-8 bg-[#d4af37]" />
+            <p className="text-[11px] font-medium tracking-[0.3em] uppercase text-[#d4af37]">
               CONCIERGE
             </p>
           </div>
@@ -56,7 +56,7 @@ export default function Contact() {
               IMPOSSIBLE.
             </span>
           </h1>
-          <p className="text-base md:text-lg text-slate-400 font-light max-w-xl leading-relaxed">
+          <p className="text-base md:text-lg text-blue-100/85 font-light max-w-xl leading-relaxed">
             Whether it&apos;s a residential villa, commercial complex, retail interior, bamboo
             pavilion, PEB shed, or road infrastructure—Vijaya Constructions &amp; Interiors is ready
             to deliver on time and on budget.
@@ -66,9 +66,9 @@ export default function Contact() {
         {/* Contact Info Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
           {/* Office Address */}
-          <div className="bg-[#121212] border border-white/10 p-8 rounded-sm space-y-4">
-            <MapPin className="w-5 h-5 text-[#c1a96c]" />
-            <p className="text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+          <div className="bg-[#0a2657] border border-white/15 p-8 rounded-sm space-y-4">
+            <MapPin className="w-5 h-5 text-[#d4af37]" />
+            <p className="text-[10px] font-semibold tracking-[0.25em] uppercase text-[#d4af37]">
               OFFICE &amp; STUDIO
             </p>
             <p className="text-sm text-white font-light leading-relaxed">
@@ -78,7 +78,7 @@ export default function Contact() {
               href="https://maps.google.com/?q=Auto+Nagar+Visakhapatnam+530012"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#c1a96c] hover:text-white transition-colors pt-2"
+              className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4af37] hover:text-white transition-colors pt-2"
             >
               <span>GET DIRECTIONS</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -86,9 +86,9 @@ export default function Contact() {
           </div>
 
           {/* Direct Connect */}
-          <div className="bg-[#121212] border border-white/10 p-8 rounded-sm space-y-4">
-            <Phone className="w-5 h-5 text-[#c1a96c]" />
-            <p className="text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+          <div className="bg-[#0a2657] border border-white/15 p-8 rounded-sm space-y-4">
+            <Phone className="w-5 h-5 text-[#d4af37]" />
+            <p className="text-[10px] font-semibold tracking-[0.25em] uppercase text-[#d4af37]">
               DIRECT CONNECT
             </p>
             <div className="space-y-1.5">
@@ -96,7 +96,7 @@ export default function Contact() {
                 <a
                   key={phone}
                   href={`tel:${phone.replace(/\s+/g, "")}`}
-                  className="block text-base text-white hover:text-[#c1a96c] transition-colors"
+                  className="block text-base text-white hover:text-[#d4af37] transition-colors"
                 >
                   {phone}
                 </a>
@@ -104,28 +104,28 @@ export default function Contact() {
             </div>
             <a
               href={`mailto:${COMPANY_INFO.email}`}
-              className="inline-flex items-center gap-2 text-xs text-slate-300 hover:text-[#c1a96c] transition-colors pt-1 break-all"
+              className="inline-flex items-center gap-2 text-xs text-blue-100 hover:text-[#d4af37] transition-colors pt-1 break-all"
             >
-              <Mail className="w-3.5 h-3.5 text-[#c1a96c] flex-shrink-0" />
+              <Mail className="w-3.5 h-3.5 text-[#d4af37] flex-shrink-0" />
               <span>{COMPANY_INFO.email}</span>
             </a>
           </div>
 
           {/* WhatsApp */}
-          <div className="bg-[#121212] border border-white/10 p-8 rounded-sm space-y-4">
-            <MessageSquare className="w-5 h-5 text-[#c1a96c]" />
-            <p className="text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+          <div className="bg-[#0a2657] border border-white/15 p-8 rounded-sm space-y-4">
+            <MessageSquare className="w-5 h-5 text-[#d4af37]" />
+            <p className="text-[10px] font-semibold tracking-[0.25em] uppercase text-[#d4af37]">
               WHATSAPP CONCIERGE
             </p>
             <p className="text-base text-white">{COMPANY_INFO.phones[0]}</p>
-            <p className="text-xs text-slate-400 tracking-wider uppercase">
+            <p className="text-xs text-blue-200/75 tracking-wider uppercase">
               {COMPANY_INFO.hours}
             </p>
             <a
               href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20Vijaya%20Constructions%2C%20I%20would%20like%20to%20discuss%20a%20project.`}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#c1a96c] hover:text-white transition-colors pt-1"
+              className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.2em] uppercase text-[#d4af37] hover:text-white transition-colors pt-1"
             >
               <span>START CHAT</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -133,26 +133,26 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* Project Inquiry Form */}
-        <div className="bg-[#121212] border border-white/10 rounded-sm p-8 sm:p-12">
+        {/* Project Inquiry Form (Crisp White Card on Royal Blue) */}
+        <div className="bg-white text-[#061a3c] border-2 border-[#d4af37]/40 rounded-sm p-8 sm:p-12 shadow-2xl">
           <div className="max-w-2xl mb-10 space-y-2">
-            <p className="text-[11px] font-medium tracking-[0.3em] uppercase text-[#c1a96c]">
+            <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-[#b88f22]">
               PROJECT INQUIRY
             </p>
-            <h2 className="font-serif text-3xl text-white">
+            <h2 className="font-serif text-3xl text-[#061a3c]">
               Tell us about your architectural or construction vision.
             </h2>
           </div>
 
           {submitted ? (
-            <div className="bg-[#1d1b15] border border-[#c1a96c]/40 p-8 rounded-sm flex flex-col sm:flex-row items-start sm:items-center gap-5">
-              <CheckCircle2 className="w-10 h-10 text-[#c1a96c] flex-shrink-0" />
+            <div className="bg-[#061a3c] text-white border border-[#d4af37] p-8 rounded-sm flex flex-col sm:flex-row items-start sm:items-center gap-5">
+              <CheckCircle2 className="w-10 h-10 text-[#d4af37] flex-shrink-0" />
               <div className="space-y-1">
                 <h3 className="font-serif text-2xl text-white">
                   Thank you, {form.name || "Valued Client"}.
                 </h3>
-                <p className="text-sm text-slate-300 font-light">
-                  Your inquiry for <span className="text-[#c1a96c]">{form.service}</span> has been
+                <p className="text-sm text-blue-100/85 font-light">
+                  Your inquiry for <span className="text-[#d4af37]">{form.service}</span> has been
                   recorded. Our Visakhapatnam team will reach out shortly, or call us directly at{" "}
                   {COMPANY_INFO.phones[0]}.
                 </p>
@@ -169,7 +169,7 @@ export default function Contact() {
                     message: "",
                   });
                 }}
-                className="sm:ml-auto text-xs tracking-[0.2em] uppercase text-[#c1a96c] hover:text-white underline cursor-pointer"
+                className="sm:ml-auto text-xs tracking-[0.2em] uppercase text-[#d4af37] hover:text-white underline cursor-pointer"
               >
                 NEW INQUIRY
               </button>
@@ -178,7 +178,7 @@ export default function Contact() {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label className="block text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+                  <label className="block text-[10px] font-bold tracking-[0.25em] uppercase text-[#061a3c]/70">
                     CLIENT NAME *
                   </label>
                   <input
@@ -187,12 +187,12 @@ export default function Contact() {
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
                     placeholder="Enter your full name"
-                    className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#c1a96c] outline-none px-4 py-3.5 text-sm text-white rounded-sm transition-colors"
+                    className="w-full bg-[#f4f7fb] border border-[#061a3c]/15 focus:border-[#d4af37] outline-none px-4 py-3.5 text-sm text-[#061a3c] rounded-sm transition-colors"
                   />
                 </div>
 
                 <div className="space-y-2">
-                  <label className="block text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+                  <label className="block text-[10px] font-bold tracking-[0.25em] uppercase text-[#061a3c]/70">
                     PHONE NUMBER *
                   </label>
                   <input
@@ -201,12 +201,12 @@ export default function Contact() {
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
                     placeholder="+91 9XXXXXXXXX"
-                    className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#c1a96c] outline-none px-4 py-3.5 text-sm text-white rounded-sm transition-colors"
+                    className="w-full bg-[#f4f7fb] border border-[#061a3c]/15 focus:border-[#d4af37] outline-none px-4 py-3.5 text-sm text-[#061a3c] rounded-sm transition-colors"
                   />
                 </div>
 
                 <div className="space-y-2">
-                  <label className="block text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+                  <label className="block text-[10px] font-bold tracking-[0.25em] uppercase text-[#061a3c]/70">
                     EMAIL ADDRESS
                   </label>
                   <input
@@ -214,18 +214,18 @@ export default function Contact() {
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
                     placeholder="you@example.com"
-                    className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#c1a96c] outline-none px-4 py-3.5 text-sm text-white rounded-sm transition-colors"
+                    className="w-full bg-[#f4f7fb] border border-[#061a3c]/15 focus:border-[#d4af37] outline-none px-4 py-3.5 text-sm text-[#061a3c] rounded-sm transition-colors"
                   />
                 </div>
 
                 <div className="space-y-2">
-                  <label className="block text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+                  <label className="block text-[10px] font-bold tracking-[0.25em] uppercase text-[#061a3c]/70">
                     SERVICE CATEGORY
                   </label>
                   <select
                     value={form.service}
                     onChange={(e) => setForm({ ...form, service: e.target.value })}
-                    className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#c1a96c] outline-none px-4 py-3.5 text-sm text-white rounded-sm transition-colors"
+                    className="w-full bg-[#f4f7fb] border border-[#061a3c]/15 focus:border-[#d4af37] outline-none px-4 py-3.5 text-sm text-[#061a3c] rounded-sm transition-colors"
                   >
                     {CORE_SERVICES_LIST.map((srv) => (
                       <option key={srv} value={srv}>
@@ -245,7 +245,7 @@ export default function Contact() {
               </div>
 
               <div className="space-y-2">
-                <label className="block text-[10px] font-semibold tracking-[0.25em] uppercase text-slate-400">
+                <label className="block text-[10px] font-bold tracking-[0.25em] uppercase text-[#061a3c]/70">
                   PROJECT DETAILS &amp; LOCATION
                 </label>
                 <textarea
@@ -253,13 +253,13 @@ export default function Contact() {
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
                   placeholder="Share plot size, project scope, timeline, or Visakhapatnam location details..."
-                  className="w-full bg-[#0a0a0a] border border-white/15 focus:border-[#c1a96c] outline-none px-4 py-3.5 text-sm text-white rounded-sm transition-colors resize-none"
+                  className="w-full bg-[#f4f7fb] border border-[#061a3c]/15 focus:border-[#d4af37] outline-none px-4 py-3.5 text-sm text-[#061a3c] rounded-sm transition-colors resize-none"
                 />
               </div>
 
               <button
                 type="submit"
-                className="inline-flex items-center gap-3 bg-[#c1a96c] hover:bg-[#d4bc80] text-black text-xs font-semibold tracking-[0.22em] uppercase px-9 py-4 rounded-sm transition-colors cursor-pointer"
+                className="inline-flex items-center gap-3 bg-[#061a3c] hover:bg-[#0a2657] text-[#d4af37] border border-[#d4af37] text-xs font-bold tracking-[0.22em] uppercase px-9 py-4 rounded-sm transition-colors cursor-pointer"
               >
                 <span>SUBMIT INQUIRY</span>
                 <ArrowRight className="w-4 h-4" />
