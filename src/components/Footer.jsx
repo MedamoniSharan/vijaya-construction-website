@@ -113,15 +113,31 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Copyright */}
-        <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-200/60">
+        {/* Copyright & Made By */}
+        <div className="mt-14 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-blue-200/60">
           <p>
             © {new Date().getFullYear()} Vijaya Constructions &amp; Interiors — Asia A To Z Services.
             All rights reserved.
           </p>
-          <p className="tracking-[0.15em] uppercase text-[10px] text-[#d4af37]">
-            Visakhapatnam, Andhra Pradesh
-          </p>
+
+          <div className="flex items-center gap-6">
+            <p className="tracking-[0.15em] uppercase text-[10px] text-[#d4af37]">
+              Visakhapatnam, Andhra Pradesh
+            </p>
+            <div className="flex items-center gap-2.5 bg-white/5 border border-white/10 px-3.5 py-1.5 rounded-sm">
+              <span className="text-[11px] tracking-wider uppercase text-blue-100/75">
+                Made by
+              </span>
+              <img
+                src="/images/staffarc-logo.avif"
+                alt="Staffarc"
+                className="h-5 w-auto object-contain"
+              />
+              <span className="text-xs font-semibold tracking-wider text-white">
+                Staffarc
+              </span>
+            </div>
+          </div>
         </div>
       </div>
     </footer>
